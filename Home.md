@@ -19,7 +19,7 @@ github에서 배포중인 스크립트를 Roll20에 실제로 적용하는 방�
 
 ㅤ
 
-![](https://github.com/kibkibe/roll20_api_scripts/blob/master/wiki_image/1_1_2.png)
+![](https://github.com/kibkibe/roll20-api-scripts/blob/master/wiki_image/1_1_2.png)
 
 스크립트 설정 화면으로 진입할 수 있습니다. 각 버튼과 탭의 기능은 아래와 같습니다.
 * Script Library: Roll20에서 공식적으로 배포하는 스크립트를 가져올 수 있는 탭입니다.
@@ -45,7 +45,7 @@ github에서 배포중인 스크립트를 Roll20에 실제로 적용하는 방�
 
 ㅤ
 
-![](https://github.com/kibkibe/roll20_api_scripts/blob/master/wiki_image/1_2_2.png)
+![](https://github.com/kibkibe/roll20-api-scripts/blob/master/wiki_image/1_2_2.png)
 
 코드 본문을 선택한 후 클립보드에 복사합니다.
 코드의 시작 부분과 끝 부분이 주석으로 표시되어 있으므로 참고해서 영역을 설정하시면 됩니다.
