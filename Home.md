@@ -66,9 +66,9 @@ Roll20 API Script 화면으로 돌아가서 복사한 코드를 붙여넣고 [Sa
 
 ㅤ
 ## 여러 스크립트의 코드를 한 곳에 저장하기
-![](https://github.com/kibkibe/roll20-api-scripts/blob/master/wiki_image/1_3_1.png)
+![](https://github.com/kibkibe/roll20-api-scripts/blob/master/wiki_image/1_3.png)
 
 Roll20에서 게임방을 복제해도 API 스크립트는 복사대상에 포함되지 않아 직접 코드를 옮겨넣어야 합니다. 이 때 여러개의 스크립트를 개별 .js 파일로 관리하면 게임방을 생성할 때 마다 옮겨야 하는 파일의 갯수가 많아져 불편할 수 있습니다.  
 아래의 링크를 통해 여러 스크립트를 하나의 코드로 병합하여 사용하면 간편하게 관리하실 수 있습니다.
 
-[ 코드 통합 설치페이지 링크 ](https://kibkibe.github.io/roll20/)
+[ [ 코드 통합 설치페이지 링크 ] ](https://kibkibe.github.io/roll20/)
